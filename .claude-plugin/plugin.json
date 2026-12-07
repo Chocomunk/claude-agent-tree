@@ -1,0 +1,6 @@
+{
+  "name": "agent-tree",
+  "version": "0.1.0",
+  "description": "A pane showing the session's full subagent tree, nested agents included, with each agent's transcript one click away.",
+  "types": "./types/index.d.ts"
+}

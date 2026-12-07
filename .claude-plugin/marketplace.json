@@ -1,0 +1,5 @@
+{
+  "name": "claude-agent-tree",
+  "owner": { "name": "Chocomunk" },
+  "plugins": [{ "name": "agent-tree", "source": "./" }]
+}
